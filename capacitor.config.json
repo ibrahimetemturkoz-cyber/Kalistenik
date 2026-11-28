@@ -1,0 +1,8 @@
+{
+  "appId": "com.senin.kalistenik",
+  "appName": "Kalistenik",
+  "webDir": "www",
+  "backgroundColor": "#070807",
+  "server": { "androidScheme": "https" },
+  "android": { "allowMixedContent": false }
+}
